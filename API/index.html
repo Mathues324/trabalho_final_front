@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfoBrasil - API Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Trabalho API</h1>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      
+      <section class="card">
+        <h2>🔎 Consulta CEP </h2>
+        <div class="form-group">
+          <label for="cepInput">CEP</label>
+          <input type="text" id="cepInput" placeholder="Ex: 90010010" maxlength="9">
+          <button id="btnConsultarCep">Consultar CEP</button>
+        </div>
+        <div id="resCep" class="resultado hidden"></div>
+      </section>
+
+      <section class="card">
+        <h2>🗺️ Estados e Cidades (IBGE)</h2>
+        <div class="btn-group">
+          <button id="btnCarregarEstados" class="secondary">Carregar Estados</button>
+          <button id="btnLimparIbge" class="secondary">Limpar</button>
+        </div>
+        <div class="form-group">
+          <label for="selEstados">Estado</label>
+          <select id="selEstados">
+            <option value="">Aguardando ação...</option>
+          </select>
+          <label for="selCidades">Cidade</label>
+          <select id="selCidades">
+            <option value="">Selecione um estado...</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="card full-width">
+        <h2>☀️ Previsão do Tempo </h2>
+        <div class="weather-controls">
+          <div class="form-group">
+            <label for="cidadeClima">Nome da Cidade</label>
+            <input type="text" id="cidadeClima" placeholder="Ex: Porto Alegre">
+          </div>
+          <button id="btnBuscarClima">Ver clima agora</button>
+        </div>
+        
+        <div class="btn-group mt-2">
+          <button id="btnUsarIbge" class="secondary small">Usar cidade selecionada acima</button>
+          <button id="btnLimparClima" class="secondary small">Limpar resultado</button>
+        </div>
+
+        <div id="resClima" class="resultado hidden"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
